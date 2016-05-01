@@ -1,0 +1,1 @@
+![Circuit](https://upload.wikimedia.org/wikipedia/commons/c/c4/Solar_cell_equivalent_circuit.svg)
