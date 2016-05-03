@@ -2,7 +2,7 @@
 ---
 1. Follow the install instructions for the platform from the README.md here.
   - Make sure you can run the program directly with `python batch-iv-analysis.py` before proceeding
-1. Run `pip install pyinstaller`
+1. run `pip install pyinstaller`
 1. run `pyinstaller --icon icon.ico batch-iv-analysis.py` in the project directory
   - The standalone release files will be in a newly created folder called `dist`
   - These files can then be copied to another computer to run the tool there
