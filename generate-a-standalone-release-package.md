@@ -1,0 +1,7 @@
+### How to generate a standalone release package (for windows/OSX)
+---
+1. Follow the install instructions for the platform from the README.md here.
+  - Make sure you can run the program directly with `python batch-iv-analysis.py` before proceeding
+1. run `python setup.py build` in the project directory
+  - The standalone release files will be in a newly created folder called `build`
+  - These files can then be copied to another computer to run the tool there
