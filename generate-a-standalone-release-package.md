@@ -3,7 +3,7 @@
 1. Follow the install instructions for the platform from the README.md here.
   - Make sure you can run the program directly with `python batch-iv-analysis.py` before proceeding
 1. run `pip install pyinstaller`
-1. run `pyinstaller --icon icon.ico batch-iv-analysis.py` in the project directory
+1. run `pyinstaller --hidden-import=scipy.linalg --hidden-import=scipy.linalg.cython_blas --hidden-import=scipy.linalg.cython_lapack --hidden-import=scipy.integrate --hidden-import=h5py._errors --hidden-import=h5py.defs --hidden-import=h5py.utils --hidden-import=h5py.h5ac --hidden-import=h5py._proxy --hidden-import=tkinter.filedialog --icon icon.ico batch-iv-analysis.py` in the project directory
   - The standalone release files will be in a newly created folder called `dist`
   - These files can then be copied to another computer to run the tool there
 
