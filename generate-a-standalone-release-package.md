@@ -5,3 +5,8 @@
 1. run `python setup.py build` in the project directory
   - The standalone release files will be in a newly created folder called `build`
   - These files can then be copied to another computer to run the tool there
+
+#### Issues
+cx_Freeze has some bug associated with scikit so that `python setup.py build` will give ImportError: No module named 'scipy'
+
+To fix it, modify cx_Freeze's hooks.py file, line 548, `finder.IncludePackage("scipy.lib")` to be `finder.IncludePackage("scipy._lib")`
