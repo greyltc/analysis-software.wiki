@@ -10,4 +10,4 @@
 #### Gotchas
 1. __"Intel MKL FATAL ERROR: Cannot load mkl_intel_thread.dll."__ on processing a file:  
   Copy all of the .dll files in site-packages/numpy/core to the same folder as the .exe  
-  `copy ..\..\python-3.4.4\Lib\site-packages\numpy\core\*.dll dist\exe.win32-3.4\.`
+  `copy ..\..\python-3.4.4\Lib\site-packages\numpy\core\*.dll dist\batch-iv-analysis\.`
