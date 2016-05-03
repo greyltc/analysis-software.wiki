@@ -10,3 +10,4 @@
 cx_Freeze has some bug associated with scikit so that `python setup.py build` will give ImportError: No module named 'scipy'
 
 To fix it, modify cx_Freeze's hooks.py file, line 548, `finder.IncludePackage("scipy.lib")` to be `finder.IncludePackage("scipy._lib")`
+This file can be found in WinPython in `WinPython-32bit-3.4.4.2Qt5\python-3.4.4\Lib\site-packages\cx_Freeze`
