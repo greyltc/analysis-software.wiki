@@ -4,7 +4,7 @@ You need the following to get started:
 - https://anaconda.org/anaconda/pyqt/5.6.0/download/win-32/pyqt-5.6.0-py34_0.tar.bz2
 - https://anaconda.org/anaconda/git/2.9.3/download/win-32/git-2.9.3-0.tar.bz2
 - A folder, `batch-iv-analysis.git`, that is a mirror of this repo
-  - `git clone --mirror batch-iv-analysis.git`
+  - `git clone --mirror https://github.com/greysAcademicCode/batch-iv-analysis.git`
 
 All in one go then:
 ```
@@ -12,7 +12,7 @@ wget https://repo.continuum.io/archive/Anaconda3-2.2.0-Windows-x86.exe
 wget https://anaconda.org/anaconda/qt/5.6.0/download/win-32/qt-5.6.0-vc9_0.tar.bz2
 wget https://anaconda.org/anaconda/pyqt/5.6.0/download/win-32/pyqt-5.6.0-py34_0.tar.bz2
 wget https://anaconda.org/anaconda/git/2.9.3/download/win-32/git-2.9.3-0.tar.bz2
-git clone --mirror batch-iv-analysis.git
+git clone --mirror https://github.com/greysAcademicCode/batch-iv-analysis.git
 ```
 
 Then:
