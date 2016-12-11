@@ -1,5 +1,6 @@
 You need the following to get started:
 ```
+https://pypi.python.org/packages/b4/22/9e9bfbc8d3197c47e45615934b1e7926c54ab62da3994c7aeb6ed1debc7e/gmpy2-2.0.8-cp34-none-win32.whl
 https://repo.continuum.io/pkgs/free/win-32/menuinst-1.4.2-py34_1.tar.bz2
 https://repo.continuum.io/pkgs/free/win-32/conda-env-2.6.0-0.tar.bz2
 https://repo.continuum.io/pkgs/free/win-32/git-2.9.3-0.tar.bz2
