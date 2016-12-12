@@ -17,3 +17,12 @@ pyinstaller --hidden-import=scipy.linalg --hidden-import=scipy.linalg.cython_bla
   Copy all of the .dll files in site-packages/numpy/core to the same folder as the .exe  
   `copy ..\..\python-3.4.4.amd64\Lib\site-packages\numpy\core\*.dll dist\batch-iv-analysis\.`
   (This gotcha can probably be fixed by using the `--resource` option for pyinstaller)
+
+
+#### Anaconda
+In anaconda:
+```bash
+conda install constructor
+constructor . # this uses constructor.yaml to build an environment installer
+#constructor --platform win-32 . # build for win32 (must be done on windows)
+```
